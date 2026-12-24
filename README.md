@@ -1,17 +1,21 @@
-# Samsung Art Mode CLI
+# Samsung Art Mode CLI: control The Frame TV from your terminal
+
+[![Samsung Art Mode CLI: control The Frame TV from your terminal](docs/og-image.png)](https://spacecorps.github.io/Samsung-Artmode-Cli/)
 
 [![Release](https://img.shields.io/github/v/release/SpaceCorps/Samsung-Artmode-Cli?color=blue&label=version)](https://github.com/SpaceCorps/Samsung-Artmode-Cli/releases/latest)
 [![CI](https://github.com/SpaceCorps/Samsung-Artmode-Cli/actions/workflows/ci.yml/badge.svg)](https://github.com/SpaceCorps/Samsung-Artmode-Cli/actions/workflows/ci.yml)
 [![Docs](https://img.shields.io/badge/docs-online-success)](https://spacecorps.github.io/Samsung-Artmode-Cli/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A blazing fast, native command-line tool and agent interface for **Samsung The Frame TV Art Mode**. Built in native Rust 2024 for developers, home automation enthusiasts, and autonomous AI agents.
+**Samsung Art Mode CLI** controls Art Mode on **Samsung The Frame** TVs over your local network. Upload your own pictures, pick the artwork and matte, set the brightness and run slideshows from a shell, a home automation script or an AI agent. It is one native Rust binary and needs no cloud service.
+
+[Install](#installation) · [Quickstart](#quickstart) · [Commands](#command-reference) · [Documentation](https://spacecorps.github.io/Samsung-Artmode-Cli/) · [AI agent guide](https://spacecorps.github.io/Samsung-Artmode-Cli/llms.txt)
 
 ---
 
 ## Highlights
 
-- ⚡ **Sub-3ms Startup**: Compiled as a native static binary with zero runtime dependencies. Cold-starts in ~1–3 ms.
+- ⚡ **Single Native Binary**: Written in Rust, with no .NET, Node.js or Python runtime to install.
 - 🔐 **OS Keystore Integration**: TV authentication tokens are stored securely in native host vaults (macOS Keychain, Linux Secret Service, Windows DPAPI).
 - 📺 **Full Art Mode Surface**: Commands for pairing, status, artwork listing, current display, selection, image uploads, deletion, favorites, brightness adjustment, matte swapping, and slideshow automation.
 - 🤖 **AI Agent Native**: Machine-readable `--json` output, standardized error envelopes with stable exit codes, and self-documenting `agent-readme`.
@@ -155,7 +159,20 @@ samsung-artmode agent-readme --json
 
 ## Origins & Lineage
 
-The original prototype was created by Niels Bosma as the .NET global tool [`SamsungArtMode.Console`](https://github.com/nielsbosma/SamsungArtMode.Console). SpaceCorps ported the codebase to native Rust (Edition 2024) to deliver instant cold starts, zero runtime dependencies, native OS keystore credential storage, and an autonomous agent discovery interface.
+The original prototype was created by Niels Bosma as the .NET global tool [`SamsungArtMode.Console`](https://github.com/nielsbosma/SamsungArtMode.Console). SpaceCorps ported the codebase to native Rust (Edition 2024) to deliver a single binary with no runtime to install, native OS keystore credential storage, and an autonomous agent discovery interface.
+
+---
+
+## More SpaceCorps tools
+
+| Tool | What it does |
+|:---|:---|
+| [Notify CLI](https://github.com/SpaceCorps/Notify-Cli) | Send notifications to Slack webhooks, email, system alerts and message boxes. |
+| [DiskLens](https://github.com/SpaceCorps/DiskLens) | See which folders fill your disk, in a terminal or a desktop window. |
+| [Sliplane CLI](https://github.com/SpaceCorps/Sliplane-Cli) | Deploy and manage services on Sliplane cloud hosting. |
+| [open-agents](https://github.com/SpaceCorps/open-agents) | One interface over seven coding-agent CLIs, with memory between runs. |
+
+See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [SpaceCorps](https://spacecorps.tech), the team behind the [Space3d](https://github.com/SpaceCorps/Space3d) game engine and the space MMO [SpaceCorps 2027](https://play.spacecorps.tech/).
 
 ---
 
