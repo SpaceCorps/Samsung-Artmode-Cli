@@ -19,8 +19,7 @@ pub fn run(
             readme::print();
             Ok(())
         }
-        Command::Login { host: pair_host, name, timeout }
-        | Command::Pair { host: pair_host, name, timeout } => {
+        Command::Login { host: pair_host, name, timeout } | Command::Pair { host: pair_host, name, timeout } => {
             art::pair(pair_host.as_deref().or(host.as_deref()), name.as_deref(), timeout, verbose)
         }
 
