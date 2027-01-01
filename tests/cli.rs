@@ -519,4 +519,3 @@ fn test_login_command() {
     let stdout = String::from_utf8_lossy(&out.stdout);
     assert!(stdout.contains("Log in / pair with a Samsung Frame TV"));
 }
-
