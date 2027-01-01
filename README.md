@@ -179,4 +179,4 @@ See [all SpaceCorps repositories](https://github.com/SpaceCorps). Built by [Spac
 ## License
 
 Released under the [MIT License](LICENSE).
-Copyright © 2026 SpaceCorps.
+Copyright © 2027 SpaceCorps.
